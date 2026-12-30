@@ -1,0 +1,6 @@
+# Dados brutos da Olist e caches
+data/
+*.zip
+__pycache__/
+.pytest_cache/
+.env
